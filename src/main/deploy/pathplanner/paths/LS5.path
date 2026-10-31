@@ -8,24 +8,24 @@
       },
       "prevControl": null,
       "nextControl": {
-        "x": 0.7126922269889944,
-        "y": 7.340373155590985
+        "x": 0.6744229607604886,
+        "y": 7.16306119198379
       },
       "isLocked": false,
       "linkedName": null
     },
     {
       "anchor": {
-        "x": 3.828,
-        "y": 7.271
+        "x": 2.580636363636364,
+        "y": 5.519181818181819
       },
       "prevControl": {
-        "x": 2.2922533277516677,
-        "y": 7.338628735265233
+        "x": 1.8186558573511444,
+        "y": 6.157080714363572
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "LS56"
     }
   ],
   "rotationTargets": [],
@@ -42,7 +42,7 @@
   },
   "goalEndState": {
     "velocity": 0.0,
-    "rotation": -75.0
+    "rotation": -45.0
   },
   "reversed": false,
   "folder": null,

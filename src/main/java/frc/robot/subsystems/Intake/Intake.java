@@ -51,10 +51,6 @@ public class Intake{
     /** Explicit operator homing can be repeated after a lost reference or failed attempt. */
     public Command zeroCommand() {
       var config = IntakeConstants.RackAndPinion.getZeroConfig();
-      // Reject the recorded mid-travel stall instead of redefining that location as zero.
-      // This still relies on the old relative reference; a home switch is needed for absolute proof.
-      config.kMaxPreZeroPositionError = config.kConfirmTolerance;
-      config.kMaxFeedbackAge = Seconds.of(0.1);
       return zeroAgainstHardStopCommand(config, RETRACT);
     }
 

@@ -12,6 +12,7 @@ import edu.wpi.first.units.measure.Current;
 import edu.wpi.first.units.measure.Distance;
 
 import static edu.wpi.first.units.Units.Amps;
+import static edu.wpi.first.units.Units.Rotations;
 
 import com.ctre.phoenix6.configs.TalonFXConfiguration;
 import com.ctre.phoenix6.signals.GravityTypeValue;
@@ -111,16 +112,16 @@ public class IntakeConstants {
      */
     public static ZeroConfig getZeroConfig(){
         ZeroConfig config = new ZeroConfig();
-        config.kVoltage = Units.Volts.of(-1.0);
+        config.kVoltage = Units.Volts.of(-1.5);
         config.kZeroPosition = kHardStopAngle;
-        config.kConfirmTolerance = converter.toAngle(Units.Inches.of(0.25));
+        config.kConfirmTolerance = Rotations.of(10);
         config.kStalledVelocity = converter.toAngle(Units.Inches.of(0.1)).per(Units.Second);
         config.kStartupGrace = Units.Seconds.of(0.3);
         config.kStalledTime = Units.Seconds.of(0.15);
         // Recorded -1 V travel is about 0.65 in/s: 3.61 inches takes roughly 5.6 seconds.
         // Allow startup, stall confirmation, and brief bumper contact within a bounded attempt.
-        config.kTimeout = Units.Seconds.of(8.0);
-        config.kConfirmTimeout = Units.Seconds.of(0.5);
+        config.kTimeout = Units.Seconds.of(5.);
+        config.kConfirmTimeout = Units.Seconds.of(4.);
         return config;
     }
 

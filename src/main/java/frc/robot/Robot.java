@@ -59,7 +59,7 @@ public class Robot extends TimedRobot {
 
 			new Auto.NamedCommand("Intake", SuperStructure.RunIntake()),
 
-			new Auto.NamedCommand("Stop Intake", SuperStructure.StopIntake())
+			new Auto.NamedCommand("Stop Intaking", SuperStructure.StopIntake())
 		);
 
 		Camera.get().setPipeline(PipelineConstants.APRIL_TAG);

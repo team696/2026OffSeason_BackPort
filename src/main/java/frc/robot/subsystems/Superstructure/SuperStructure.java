@@ -22,7 +22,8 @@ public class SuperStructure {
         return Commands.parallel(
             Intake.RackAndPinion.get().setpointCommand(Intake.RackAndPinion.EXTEND),
             SuperStructureConstants.IntakeRollers()
-        ).alongWith(Hopper.Rollers.get().setpointCommand(Hopper.Rollers.SLOW_INTAKE));
+        )
+        .alongWith(Hopper.Rollers.get().setpointCommand(Hopper.Rollers.SLOW_INTAKE));
     }
 
     public static Command Outtake() {

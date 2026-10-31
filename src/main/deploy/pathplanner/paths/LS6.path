@@ -3,16 +3,16 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 3.828,
-        "y": 7.271
+        "x": 2.580636363636364,
+        "y": 5.519181818181819
       },
       "prevControl": null,
       "nextControl": {
-        "x": 5.722101881801299,
-        "y": 7.097034264029323
+        "x": 2.3951136363636363,
+        "y": 7.889749999999999
       },
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "LS56"
     },
     {
       "anchor": {
@@ -20,8 +20,8 @@
         "y": 6.951829545454546
       },
       "prevControl": {
-        "x": 6.610602272727273,
-        "y": 7.7660681818181825
+        "x": 5.7757499999999995,
+        "y": 7.642386363636364
       },
       "nextControl": null,
       "isLocked": false,
@@ -60,7 +60,7 @@
   "folder": null,
   "idealStartingState": {
     "velocity": 0.0,
-    "rotation": -75.0
+    "rotation": -45.0
   },
   "useDefaultConstraints": true
 }

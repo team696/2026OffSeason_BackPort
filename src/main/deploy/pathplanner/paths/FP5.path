@@ -3,13 +3,13 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 0.5089659090909089,
-        "y": 4.838931818181818
+        "x": 0.406,
+        "y": 4.8
       },
       "prevControl": null,
       "nextControl": {
-        "x": 0.46053772351633715,
-        "y": 5.392468512227005
+        "x": 0.4175721631930176,
+        "y": 5.3555305984836075
       },
       "isLocked": false,
       "linkedName": null
@@ -17,15 +17,15 @@
     {
       "anchor": {
         "x": 0.406,
-        "y": 7.57
+        "y": 7.4
       },
       "prevControl": {
-        "x": 0.3443100260613783,
-        "y": 7.2201387723492045
+        "x": 0.3998949593502791,
+        "y": 7.044794059767387
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "FP56"
     }
   ],
   "rotationTargets": [],
@@ -40,7 +40,7 @@
     }
   ],
   "globalConstraints": {
-    "maxVelocity": 5.0,
+    "maxVelocity": 1.5,
     "maxAcceleration": 15.0,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 720.0,
@@ -57,5 +57,5 @@
     "velocity": 0.0,
     "rotation": -90.0
   },
-  "useDefaultConstraints": true
+  "useDefaultConstraints": false
 }
