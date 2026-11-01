@@ -17,15 +17,15 @@
     {
       "anchor": {
         "x": 5.724,
-        "y": 3.695
+        "y": 5.56
       },
       "prevControl": {
-        "x": 5.758737103170514,
-        "y": 3.942574905156644
+        "x": 5.724,
+        "y": 5.81
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "rs45"
     }
   ],
   "rotationTargets": [

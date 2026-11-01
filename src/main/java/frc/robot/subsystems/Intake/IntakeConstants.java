@@ -152,7 +152,7 @@ public class IntakeConstants {
 
         public static final AngularVelocity kIdleSpeed = Units.RotationsPerSecond.of(0.0);
         // Bottom roller (CAN 9): reduce commanded speeds by one third.
-        public static final AngularVelocity kIntakeSpeed = Units.RotationsPerSecond.of(40.0);
+        public static final AngularVelocity kIntakeSpeed = Units.RotationsPerSecond.of(45.0);
         public static final AngularVelocity kOuttakeSpeed = Units.RotationsPerSecond.of(-40.0);
         public static final AngularVelocity kSlowIntakeSpeed = Units.RotationsPerSecond.of(20.0);
 

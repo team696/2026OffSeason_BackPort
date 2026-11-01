@@ -16,16 +16,16 @@
     },
     {
       "anchor": {
-        "x": 7.908,
-        "y": 3.692
+        "x": 7.868034090909092,
+        "y": 3.1280000000000006
       },
       "prevControl": {
-        "x": 7.778613409415121,
-        "y": 1.9711583452211143
+        "x": 7.738647500324213,
+        "y": 1.4071583452211147
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "rs12"
     }
   ],
   "rotationTargets": [

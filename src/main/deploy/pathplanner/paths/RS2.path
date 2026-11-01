@@ -3,29 +3,29 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 7.908,
-        "y": 3.692
+        "x": 7.868034090909092,
+        "y": 3.1280000000000006
       },
       "prevControl": null,
       "nextControl": {
-        "x": 7.8061931818181804,
-        "y": 2.427136363636364
+        "x": 8.376880473065011,
+        "y": 2.1531435091375504
       },
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "rs12"
     },
     {
       "anchor": {
-        "x": 2.4157272727272727,
-        "y": 1.809
+        "x": 2.673397727272727,
+        "y": 2.210693181818182
       },
       "prevControl": {
-        "x": 2.539409090909091,
-        "y": 3.117965909090909
+        "x": 1.9412627578089081,
+        "y": 2.105635438028024
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "RS23"
     }
   ],
   "rotationTargets": [

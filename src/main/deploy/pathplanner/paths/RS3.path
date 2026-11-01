@@ -3,16 +3,16 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 2.416,
-        "y": 1.809
+        "x": 2.673397727272727,
+        "y": 2.210693181818182
       },
       "prevControl": null,
       "nextControl": {
-        "x": 2.6630909090909087,
-        "y": 0.21117045454545513
+        "x": 2.6527840909090905,
+        "y": -0.22171590909090932
       },
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "RS23"
     },
     {
       "anchor": {
@@ -21,7 +21,7 @@
       },
       "prevControl": {
         "x": 5.41479545455028,
-        "y": 0.8602045454553658
+        "y": 0.8602045454553657
       },
       "nextControl": null,
       "isLocked": false,

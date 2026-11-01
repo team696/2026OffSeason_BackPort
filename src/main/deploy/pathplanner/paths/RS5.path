@@ -4,15 +4,15 @@
     {
       "anchor": {
         "x": 5.724,
-        "y": 3.0
+        "y": 5.56
       },
       "prevControl": null,
       "nextControl": {
         "x": 8.271675870880426,
-        "y": 3.27339593057267
+        "y": 5.83339593057267
       },
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "rs45"
     },
     {
       "anchor": {
@@ -58,13 +58,13 @@
     "unlimited": false
   },
   "goalEndState": {
-    "velocity": 2.0,
+    "velocity": 0.0,
     "rotation": 180.0
   },
   "reversed": false,
   "folder": null,
   "idealStartingState": {
-    "velocity": 2.0,
+    "velocity": 0.0,
     "rotation": -90.0
   },
   "useDefaultConstraints": true
