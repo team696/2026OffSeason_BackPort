@@ -53,6 +53,8 @@ public class Binds {
 			Controls.xboxController.A.whileTrue(Swerve.get().resetGyro());
 			Controls.xboxController.LB.whileTrue(SuperStructure.Passing(ShootingState.NEUTRAL_FERRY_LEFT));
 			Controls.xboxController.RB.whileTrue(SuperStructure.Passing(ShootingState.NEUTRAL_FERRY_RIGHT));
+			// Outake juuuussstt in case of need to dump the bumper
+			Controls.xboxController.D_PAD_DOWN.whileTrue(SuperStructure.Outtake());
 			Controls.xboxController.B.and(() -> !DriverStation.isTest())
 				.whileTrue(Intake.RackAndPinion.get().setpointCommand(Intake.RackAndPinion.RETRACT));
 			// Temporary Test-mode override: hold B to run only the two intake rollers.
